@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin | College Event Manager</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="nav-link" href="index.html">Home</a>
+    <div class="brand">Admin Panel</div>
+    <a class="nav-link" href="dashboard.html">Dashboard</a>
+  </header>
+
+  <div id="admin-auth" class="auth-overlay">
+    <div class="auth-card">
+      <h2>Admin Login</h2>
+      <p>Enter the password to access the admin dashboard.</p>
+      <form id="admin-login-form">
+        <label>Admin Password<input name="password" type="password" placeholder="Password" required /></label>
+        <button type="submit" class="primary-button">Unlock Admin</button>
+      </form>
+      <p id="admin-error" class="error-text"></p>
+    </div>
+  </div>
+
+  <main id="admin-main" class="admin-main hidden">
+    <section class="section-block admin-info">
+      <h2>Admin Controls</h2>
+      <p>Only administrators can upload, edit, delete, and alter event data.</p>
+    </section>
+
+    <section class="section-block admin-form">
+      <h3>Add New Event</h3>
+      <form id="event-form">
+        <label>Title<input name="title" placeholder="Event title" required /></label>
+        <label>Date<input name="date" type="date" required /></label>
+        <label>Location<input name="location" placeholder="Venue" required /></label>
+        <label>Description<textarea name="description" placeholder="Short description" required></textarea></label>
+
+        <div id="subevents-container"></div>
+        <button type="button" id="add-subevent-btn" class="secondary-button">Add Sub Event</button>
+
+        <div class="form-actions">
+          <button type="submit" class="primary-button">Save Event</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="section-block">
+      <h3>Existing Events</h3>
+      <div id="admin-events" class="card-grid"></div>
+    </section>
+  </main>
+</body>
+</html>

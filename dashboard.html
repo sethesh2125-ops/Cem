@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | College Event Manager</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+</head>
+<body class="dashboard-page">
+  <header class="topbar">
+    <a class="nav-link" href="index.html">Home</a>
+    <div class="brand">Event Dashboard</div>
+    <a class="admin-link" href="admin.html">Admin Access</a>
+  </header>
+
+  <main class="dashboard-main">
+    <section class="section-block">
+      <h2>Upcoming Events</h2>
+      <div id="upcoming-events" class="card-grid"></div>
+    </section>
+
+    <section class="section-block">
+      <h2>Event Calendar</h2>
+      <div class="calendar-card">
+        <div class="calendar-header">
+          <button class="secondary-button" type="button" id="calendar-prev">Prev</button>
+          <div id="calendar-month-year" class="calendar-month-year"></div>
+          <button class="secondary-button" type="button" id="calendar-next">Next</button>
+        </div>
+        <div id="calendar-grid" class="calendar-grid"></div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <h2>Past Events</h2>
+      <div id="past-events" class="card-grid"></div>
+    </section>
+  </main>
+</body>
+</html>
